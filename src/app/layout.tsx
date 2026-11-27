@@ -1,12 +1,17 @@
 import "~/styles/globals.css";
 
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
+import { Geist, Cormorant_Garamond } from "next/font/google";
 
 import { TRPCReactProvider } from "~/trpc/react";
 import { ClerkProvider } from "@clerk/nextjs";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  variable: "--font-cormorant",
+  weight: ["400", "500", "600"],
+});
 
 export const metadata: Metadata = {
   title: "U Events | Event Decorations & Party Setups",
@@ -44,7 +49,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <ClerkProvider>
-      <html lang="en" className={geist.variable}>
+      <html lang="en" className={`${geist.variable} ${cormorant.variable}`}>
         <head>
           <meta name="google-site-verification" content="iGktgfgv5-e_VCStfcpI8LEWYcqPtXTp1TunpAKjVmA" />
         </head>
