@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import React, { useState } from "react";
 import AboutSection from "./_components/about";
 import ClosingSection from "./_components/closingSection";
@@ -27,25 +28,25 @@ export default function Home() {
 
         {/* 2. Navigation Bar */}
         <header className="relative z-50 mx-auto flex w-[90%] max-w-7xl items-center justify-between py-6">
-          <a href="/" className="flex items-baseline gap-2 text-white">
+          <Link href="/" className="flex items-baseline gap-2 text-white">
             <span className="font-serif text-3xl font-medium tracking-[0.06em]">U</span>
             <span className="text-sm font-semibold uppercase tracking-[0.28em]">Events</span>
-          </a>
+          </Link>
 
           {/* Desktop Navigation */}
           <nav className="hidden items-center gap-8 md:flex">
-            <a href="/#gallery" className="text-sm font-medium text-white/80 transition hover:text-white">
+            <Link href="/#gallery" className="text-sm font-medium text-white/80 transition hover:text-white">
               Gallery
-            </a>
-            <a href="/#about" className="text-sm font-medium text-white/80 transition hover:text-white">
+            </Link>
+            <Link href="/#about" className="text-sm font-medium text-white/80 transition hover:text-white">
               About
-            </a>
-            <a
+            </Link>
+            <Link
               href="/contact"
               className="rounded-full border border-white/40 bg-white px-5 py-2.5 text-sm font-semibold text-gray-900 shadow-sm transition-all hover:border-[#d5bda3] hover:bg-[#d5bda3]"
             >
               Enquire now
-            </a>
+            </Link>
           </nav>
 
           {/* Mobile Hamburger Button */}
@@ -69,34 +70,34 @@ export default function Home() {
           {isMenuOpen && (
             <div className="absolute top-full left-0 mt-2 w-full rounded-xl border border-white/10 bg-black/95 p-6 shadow-xl backdrop-blur-lg md:hidden">
               <nav className="flex flex-col gap-4 text-center">
-                <a
+                <Link
                   href="/events"
                   onClick={() => setIsMenuOpen(false)}
                   className="text-lg font-medium text-gray-200 hover:text-white"
                 >
                   Events
-                </a>
-                <a
+                </Link>
+                <Link
                   href="/#gallery"
                   onClick={() => setIsMenuOpen(false)}
                   className="text-lg font-medium text-gray-200 hover:text-white"
                 >
                   Gallery
-                </a>
-                <a
+                </Link>
+                <Link
                   href="/#about"
                   onClick={() => setIsMenuOpen(false)}
                   className="text-lg font-medium text-gray-200 hover:text-white"
                 >
                   About
-                </a>
-                <a
+                </Link>
+                <Link
                   href="/contact"
                   onClick={() => setIsMenuOpen(false)}
                   className="rounded-lg bg-white py-2.5 text-base font-semibold text-black"
                 >
                   Contact Us
-                </a>
+                </Link>
               </nav>
             </div>
           )}
@@ -118,18 +119,18 @@ export default function Home() {
             </p>
 
             <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <a
+              <Link
                 href="/contact"
                 className="w-full rounded-full bg-white px-8 py-3.5 text-sm font-semibold text-gray-900 shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#d5bda3] sm:w-auto"
               >
                 Plan your event
-              </a>
-              <a
+              </Link>
+              <Link
                 href="/#gallery"
                 className="w-full rounded-full border border-white/35 bg-black/10 px-8 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition-all duration-300 hover:border-white/70 hover:bg-white/10 sm:w-auto"
               >
                 Explore the gallery
-              </a>
+              </Link>
             </div>
           </div>
         </main>

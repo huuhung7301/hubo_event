@@ -75,7 +75,6 @@ export const galleryItems: GalleryItem[] = [
   { id: 59, title: "Elegant white event styling", categories: ["White", "Luxury", "Wedding"], importance: 4, image: "/white/Screenshot 2025-12-18 at 12.21.34 am.png", imageWidth: 548, imageHeight: 902, href: "/contact" },
   { id: 60, title: "Elegant white event styling", categories: ["White", "Luxury", "Wedding"], importance: 5, image: "/white/Screenshot 2025-12-18 at 12.41.19 am.png", imageWidth: 360, imageHeight: 366, href: "/contact" },
 
-  { id: 61, title: "Modern event concept", categories: ["Event Design", "Modern", "Styling"], importance: 4, image: "/mock-up/Brown and Orange Event Management Logo.png", imageWidth: 500, imageHeight: 500, href: "/contact" },
   { id: 62, title: "Modern event concept", categories: ["Event Design", "Modern", "Styling"], importance: 4, image: "/mock-up/ChatGPT Image Dec 19, 2025, 01_12_33 AM.png", imageWidth: 1024, imageHeight: 1024, href: "/contact" },
   { id: 63, title: "Modern event concept", categories: ["Event Design", "Modern", "Styling"], importance: 4, image: "/mock-up/ChatGPT Image Dec 19, 2025, 01_24_28 AM.png", imageWidth: 1024, imageHeight: 1024, href: "/contact" },
   { id: 64, title: "Modern event concept", categories: ["Event Design", "Modern", "Styling"], importance: 4, image: "/mock-up/ChatGPT Image Dec 19, 2025, 01_28_18 AM.png", imageWidth: 1024, imageHeight: 1024, href: "/contact" },

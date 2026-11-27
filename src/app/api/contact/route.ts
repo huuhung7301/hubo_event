@@ -84,7 +84,11 @@ if (!webhookUrl) {
       );
     }
 
-    const result = JSON.parse(responseText);
+    const parsedResult: unknown = JSON.parse(responseText);
+    const result =
+      typeof parsedResult === "object" && parsedResult !== null
+        ? parsedResult as { success?: unknown; error?: unknown }
+        : {};
 
     console.log(
       "[Google Sheets] Insertion success:",

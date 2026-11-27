@@ -55,10 +55,7 @@ export default function GalleryDetailPage() {
         <section className="overflow-hidden rounded-[2rem] bg-white shadow-xl">
           <div className="grid md:grid-cols-[minmax(0,1.15fr)_minmax(280px,0.85fr)]">
             <div
-              className="relative min-h-[360px] bg-gray-100 md:min-h-[620px]"
-              style={{
-                aspectRatio: `${currentItem.imageWidth} / ${currentItem.imageHeight}`,
-              }}
+              className="relative h-[360px] overflow-hidden bg-gray-100 md:h-[620px]"
             >
               <Image
                 src={currentItem.image}

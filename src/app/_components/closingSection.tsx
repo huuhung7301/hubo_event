@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function ClosingSection() {
   return (
     <footer className="w-full bg-[#171717] text-white">
@@ -18,29 +20,29 @@ export default function ClosingSection() {
           <p className="mx-auto mt-6 max-w-xl text-sm leading-7 text-gray-300 sm:text-base">
             Tell us about your event, your style and your vision. We would love to help bring it to life.
           </p>
-          <a
+          <Link
             href="/contact"
             className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-8 py-3.5 text-sm font-semibold text-gray-900 transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#d5bda3] hover:shadow-lg"
           >
             Start planning
             <span aria-hidden="true">→</span>
-          </a>
+          </Link>
         </div>
       </section>
 
       <div className="border-t border-white/10 px-6 py-7">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 text-sm text-gray-400 sm:flex-row">
-          <a href="/" className="text-lg font-black tracking-wider text-white">
+          <Link href="/" className="text-lg font-black tracking-wider text-white">
             U Events
-          </a>
+          </Link>
           <p className="text-center">© {new Date().getFullYear()} U Events. All rights reserved.</p>
           <nav className="flex items-center gap-6" aria-label="Footer navigation">
-            <a href="/" className="transition-colors hover:text-white">
+            <Link href="/" className="transition-colors hover:text-white">
               Home
-            </a>
-            <a href="/contact" className="transition-colors hover:text-white">
+            </Link>
+            <Link href="/contact" className="transition-colors hover:text-white">
               Contact
-            </a>
+            </Link>
           </nav>
         </div>
       </div>

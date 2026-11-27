@@ -20,19 +20,24 @@ function ContactForm() {
     setMessage("");
 
     try {
+      const getString = (fieldName: string) => {
+        const value = formData.get(fieldName);
+        return typeof value === "string" ? value : "";
+      };
+
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          name: String(formData.get("name") ?? ""),
-          email: String(formData.get("email") ?? ""),
-          phone: String(formData.get("phone") ?? ""),
-          eventType: String(formData.get("eventType") ?? ""),
-          eventDate: String(formData.get("eventDate") ?? ""),
-          guests: String(formData.get("guests") ?? ""),
-          suburb: String(formData.get("suburb") ?? ""),
-          budget: String(formData.get("budget") ?? ""),
-          message: String(formData.get("message") ?? ""),
+          name: getString("name"),
+          email: getString("email"),
+          phone: getString("phone"),
+          eventType: getString("eventType"),
+          eventDate: getString("eventDate"),
+          guests: getString("guests"),
+          suburb: getString("suburb"),
+          budget: getString("budget"),
+          message: getString("message"),
         }),
       });
 
